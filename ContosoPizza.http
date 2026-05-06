@@ -1,0 +1,35 @@
+@ContosoPizza_HostAddress = http://localhost:5031
+
+GET {{ContosoPizza_HostAddress}}/pizza/
+Accept: application/json
+
+###
+
+POST http://localhost:5031/pizza/
+Content-Type: application/json
+
+{
+    "name": "Hawaii",
+    "isGlutenFree": false
+}
+
+###
+
+PUT {{ContosoPizza_HostAddress}}/pizza/3
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Hawaiian",
+    "isGlutenFree": false
+}
+
+###
+
+DELETE {{ContosoPizza_HostAddress}}/pizza/3
+
+###
+
+@ContosoPizza_HostAddress = http://localhost:5031/salesreport/generate
+
+GET {{ContosoPizza_HostAddress}}
